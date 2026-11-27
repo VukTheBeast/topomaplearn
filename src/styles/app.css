@@ -10,8 +10,6 @@
 }
 @media (min-width: 600px) { .show-phone { display: none; } }
 
-/* P3-10 (proposed, open): navigation states in ink, so magenta keeps its one teaching meaning. */
-.lesson-row.pilot { background: linear-gradient(to right, var(--panel), transparent 70%); }
 
 /* Source references in lesson text open the sources drawer. */
 .src { font: inherit; font-size: 0.82em; color: var(--ink-2); white-space: nowrap; background: none; border: 0; padding: 0 1px; cursor: pointer; text-decoration: underline dotted var(--rule-strong) 1px; text-underline-offset: 0.2em; }
@@ -71,8 +69,12 @@
 .me-list { list-style: none; margin: 0 0 var(--s-4); padding: 0; border-top: 1px solid var(--rule); }
 .me-list li { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--rule); }
 .footer-lang { margin-left: auto; }
-.block-type.task { color: var(--ink); }
-.card.is-active { border-left-color: var(--ink); }
+/* P3-10 (open): magenta on navigation states stays as in the prototype until Vuk decides.
+   Applying the proposal is these three rules:
+   .lesson-row.pilot { background: linear-gradient(to right, var(--panel), transparent 70%); }
+   .block-type.task { color: var(--ink); }
+   .card.is-active { border-left-color: var(--ink); }
+   plus NAV_CURRENT = 'ink' in src/pages/learn.js. */
 .profile-options { grid-template-columns: minmax(0, 1fr); }
 .profile-options .option { display: grid; grid-template-columns: 28px minmax(0, 1fr); align-items: center; padding: 6px 8px; }
 .po-chart { display: block; min-width: 0; }

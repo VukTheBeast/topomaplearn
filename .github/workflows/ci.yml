@@ -1,0 +1,18 @@
+name: CI
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test            # unit tests, tokens and contrast, transliteration, progress, content schema
+      - run: npm run build
+# The end-to-end suite (tests/e2e/run.cjs) runs where Playwright and Chromium are installed; adding it here
+# needs Playwright as a dev dependency and `npx playwright install --with-deps chromium`.

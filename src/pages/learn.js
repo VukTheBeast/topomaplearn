@@ -92,8 +92,9 @@ export default {
   },
 };
 
-// Module prerequisite map. P3-10 (proposed, open): the current module is shown in ink, not
-// magenta, so magenta keeps its one teaching meaning. Recorded as a provisional choice.
+// Module prerequisite map. P3-10 (open): the current module stays magenta, as in the approved
+// prototype, until Vuk decides. The proposal is to set NAV_CURRENT to '--ink'.
+const NAV_CURRENT = '--signal';
 function drawMap(el) {
   const css = (n) => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
   const N = {
@@ -114,7 +115,7 @@ function drawMap(el) {
   parts.push(head(40, 1), head(210, '2–3'));
   for (const [k, [x, y, lab, key]] of Object.entries(N)) {
     const cur = k === 'm2';
-    parts.push(`<g><circle cx="${x}" cy="${y}" r="15" fill="${cur ? css('--ink') : css('--sheet')}" stroke="${css('--ink')}" stroke-width="2"/><text x="${x}" y="${y + 4}" text-anchor="middle" font-size="11" font-weight="700" fill="${cur ? css('--paper') : css('--ink')}" font-family="Source Code Pro, monospace">${lab}</text><text x="${x + 21}" y="${y + 4}" font-size="12.5" font-weight="${cur ? 700 : 400}" fill="${css('--ink')}" font-family="Source Sans 3, sans-serif"><tspan stroke="${css('--sheet')}" stroke-width="4" paint-order="stroke">${t(key)}</tspan></text></g>`);
+    parts.push(`<g><circle cx="${x}" cy="${y}" r="15" fill="${cur ? css(NAV_CURRENT) : css('--sheet')}" stroke="${cur ? css(NAV_CURRENT) : css('--ink')}" stroke-width="2"/><text x="${x}" y="${y + 4}" text-anchor="middle" font-size="11" font-weight="700" fill="${cur ? css('--paper') : css('--ink')}" font-family="Source Code Pro, monospace">${lab}</text><text x="${x + 21}" y="${y + 4}" font-size="12.5" font-weight="${cur ? 700 : 400}" fill="${css('--ink')}" font-family="Source Sans 3, sans-serif"><tspan stroke="${css('--sheet')}" stroke-width="4" paint-order="stroke">${t(key)}</tspan></text></g>`);
   }
   el.innerHTML = `<svg viewBox="0 0 330 310" width="100%" role="img" aria-label="${t('cmapTitle')}">${parts.join('')}</svg>`;
 }

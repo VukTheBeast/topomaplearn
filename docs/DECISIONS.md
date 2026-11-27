@@ -35,7 +35,7 @@ These are reversible and labelled in the code.
 | Item | Status | What the build does |
 |---|---|---|
 | P3-8 Dark theme | Open | Off: `<html data-theme="light">`. Dark tokens exist and pass contrast, but relief shading still reads flat on dark paper |
-| P3-10 Magenta on navigation | Open (proposal) | Applied as proposed: the current module on Learn, the "current lesson" card edge and the step-type label are ink; magenta stays on teaching marks and the active task box |
+| P3-10 Magenta on navigation | Open (proposal) | Not applied: as in the prototype. Applying it is four lines, listed in `src/styles/app.css` |
 | P3-5 2D/3D layout rule | Open | As the prototype: side by side at ratio ≥ 1.7, stacked below; one view with a toggle on phones |
 | D-P5 Mastery threshold | Provisional | 80 % in `src/config.js`; reported only, never locks anything |
 | Language URLs | – | `/en`, `/sr` (Cyrillic), `/sr-latn`. Changing them is a one-line config change |
