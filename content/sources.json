@@ -1,0 +1,401 @@
+{
+  "$comment": "Generated from docs/sources.md (project source register) on 2026-11-27. Do not edit by hand; regenerate when the register changes.",
+  "sources": {
+    "S01": {
+      "title": "US Topo Cartographic Specifications: Map Symbol Guide",
+      "publisher": "USGS",
+      "url": "https://www.usgs.gov/ngp-standards-and-specifications/us-topo-map-symbol-guide",
+      "status": "Verified"
+    },
+    "S02": {
+      "title": "US Topo Cartographic Specifications: Elevation",
+      "publisher": "USGS",
+      "url": "https://www.usgs.gov/ngp-standards-and-specifications/us-topo-cartographic-specifications-elevation",
+      "status": "Verified"
+    },
+    "S03": {
+      "title": "What is a digital elevation model (DEM)?",
+      "publisher": "USGS",
+      "url": "https://www.usgs.gov/faqs/what-digital-elevation-model-dem",
+      "status": "Partial"
+    },
+    "S04": {
+      "title": "What is the difference between lidar data and a DEM?",
+      "publisher": "USGS",
+      "url": "https://www.usgs.gov/faqs/what-difference-between-lidar-data-and-a-digital-elevation-model-dem",
+      "status": "Partial"
+    },
+    "S05": {
+      "title": "About 3DEP Products & Services",
+      "publisher": "USGS",
+      "url": "https://www.usgs.gov/3d-elevation-program/about-3dep-products-services",
+      "status": "Verified"
+    },
+    "S06": {
+      "title": "Map Reading: From the beginner to the advanced map reader (2016)",
+      "publisher": "Ordnance Survey",
+      "url": "https://www.ordnancesurvey.co.uk/documents/resources/map-reading.pdf",
+      "status": "Verified"
+    },
+    "S07": {
+      "title": "Map reading made easy",
+      "publisher": "Ordnance Survey",
+      "url": "https://www.ordnancesurvey.co.uk/documents/resources/map-reading-made-easy.pdf",
+      "status": "Verified"
+    },
+    "S08": {
+      "title": "Advanced guide to reading contours and relief (redirect from getoutside.ordnancesurvey.co.uk)",
+      "publisher": "Ordnance Survey (OS Maps)",
+      "url": "https://osmaps.com/discover/guides/advanced-contours-and-relief/",
+      "status": "Verified"
+    },
+    "S09": {
+      "title": "An Advanced Guide to Measuring Distance (2023)",
+      "publisher": "Ordnance Survey (OS Maps)",
+      "url": "https://osmaps.com/discover/guides/advanced-guide-measuring-distance/",
+      "status": "Verified"
+    },
+    "S10": {
+      "title": "Why we're adjusting Naismith's Rule (9 May 2019)",
+      "publisher": "Ordnance Survey",
+      "url": "https://www.ordnancesurvey.co.uk/blog/why-were-adjusting-naismiths-rule",
+      "status": "Verified"
+    },
+    "S11": {
+      "title": "Topographic Maps: Tips and Hints",
+      "publisher": "Natural Resources Canada",
+      "url": "https://natural-resources.canada.ca/maps-tools-publications/maps/topographic-maps/topographic-maps-tips-hints",
+      "status": "Verified"
+    },
+    "S12": {
+      "title": "Compass Bearings",
+      "publisher": "Natural Resources Canada",
+      "url": "https://natural-resources.canada.ca/maps-tools-publications/maps/topographic-maps/compass-bearings",
+      "status": "Verified"
+    },
+    "S13": {
+      "title": "Magnetic declination (modified 2019-03-01)",
+      "publisher": "Geological Survey of Canada, NRCan",
+      "url": "https://www.geomag.nrcan.gc.ca/mag_fld/magdec-en.php",
+      "status": "Verified"
+    },
+    "S14": {
+      "title": "The UTM Grid: Military Grid Reference System",
+      "publisher": "Natural Resources Canada",
+      "url": "https://www.nrcan.gc.ca/earth-sciences/geography/topographic-information/maps/9789",
+      "status": "Verified"
+    },
+    "S15": {
+      "title": "National Topographic System Maps",
+      "publisher": "Natural Resources Canada",
+      "url": "https://natural-resources.canada.ca/maps-tools-publications/maps/topographic-maps/national-topographic-system-maps",
+      "status": "Verified"
+    },
+    "S16": {
+      "title": "The Elements of Geodesy: Datums",
+      "publisher": "NOAA National Ocean Service",
+      "url": "https://oceanservice.noaa.gov/education/tutorial_geodesy/geo04_datums.html",
+      "status": "Verified"
+    },
+    "S17": {
+      "title": "What is a datum?",
+      "publisher": "NOAA National Geodetic Survey",
+      "url": "https://geodesy.noaa.gov/INFO/facts/datum.shtml",
+      "status": "Verified"
+    },
+    "S18": {
+      "title": "World Magnetic Model (WMM)",
+      "publisher": "NOAA NCEI",
+      "url": "https://www.ncei.noaa.gov/products/world-magnetic-model",
+      "status": "Verified"
+    },
+    "S19": {
+      "title": "World Magnetic Model 2025 Released",
+      "publisher": "NOAA NCEI",
+      "url": "https://www.ncei.noaa.gov/news/world-magnetic-model-2025-released",
+      "status": "Verified"
+    },
+    "S20": {
+      "title": "GPS Accuracy",
+      "publisher": "GPS.gov (US government)",
+      "url": "https://www.gps.gov/node/70",
+      "status": "Verified"
+    },
+    "S25": {
+      "title": "UTM",
+      "publisher": "Lantmäteriet (Swedish mapping agency)",
+      "url": "https://lantmateriet.se/en/geodata/gps-geodesi-och-swepos/geodesy/map-projections/utm",
+      "status": "Verified"
+    },
+    "S30": {
+      "title": "Map reading: Understanding and using national maps (2025)",
+      "publisher": "swisstopo",
+      "url": "https://www.swisstopo.admin.ch/dam/en/sd-web/LQOiovlrcX-c/Broschuere_Kartenlesen_Internet_2025_E.pdf",
+      "status": "Verified"
+    },
+    "S31": {
+      "title": "Contour lines: The enigma of terrain profiles (2024)",
+      "publisher": "swisstopo",
+      "url": "https://www.swisstopo.admin.ch/en/contour-lines",
+      "status": "Verified"
+    },
+    "S32": {
+      "title": "New slope class (6 Jul 2026)",
+      "publisher": "swisstopo",
+      "url": "https://www.swisstopo.admin.ch/en/new-slope-class",
+      "status": "Verified"
+    },
+    "S36": {
+      "title": "(see §1) EPSG:8682",
+      "publisher": "Verified",
+      "url": null,
+      "status": "Serbian state projected CRS"
+    },
+    "S38": {
+      "title": "EPSG:3046 ETRS89 / UTM zone 34N (N-E)",
+      "publisher": "epsg.io (EPSG data)",
+      "url": "https://epsg.io/3046",
+      "status": "Verified"
+    },
+    "S21": {
+      "title": "GPX 1.1 Schema Documentation",
+      "publisher": "TopoGrafix",
+      "url": "https://www.topografix.com/GPX/1/1",
+      "status": "Verified"
+    },
+    "S22": {
+      "title": "Snyder, J. P. (1987). Map projections: A working manual. USGS Professional Paper 1395. doi:10.3133/pp1395",
+      "publisher": "USGS",
+      "url": "https://pubs.usgs.gov/publication/pp1395",
+      "status": "Verified (abstract)"
+    },
+    "S23": {
+      "title": "EPSG:4326 vocabulary concept",
+      "publisher": "European Environment Agency",
+      "url": "https://dd.eionet.europa.eu/vocabularyconcept/common/epsg/4326/urn:ogc:def:crs:EPSG::4326",
+      "status": "Verified"
+    },
+    "S24": {
+      "title": "Standard for a U.S. National Grid, FGDC-STD-011-2001",
+      "publisher": "Federal Geographic Data Committee",
+      "url": "https://fgdc.gov/standards/projects/usng",
+      "status": "Verified"
+    },
+    "S26": {
+      "title": "UTM Zone Characteristics",
+      "publisher": "Penn State, College of Earth and Mineral Sciences (course page; author not named on page)",
+      "url": "https://courses.ems.psu.edu/natureofgeoinfo/print/c2_p23.html",
+      "status": "Verified"
+    },
+    "S27": {
+      "title": "How Slope works",
+      "publisher": "Esri (ArcGIS Pro 3.8 docs)",
+      "url": "https://doc.esri.com/en/arcgis-pro/latest/tool-reference/spatial-analyst/how-slope-works.html",
+      "status": "Verified"
+    },
+    "S28": {
+      "title": "How Aspect works",
+      "publisher": "Esri",
+      "url": "https://doc.esri.com/en/arcgis-pro/latest/tool-reference/spatial-analyst/how-aspect-works.html",
+      "status": "Verified"
+    },
+    "S29": {
+      "title": "How Hillshade works",
+      "publisher": "Esri",
+      "url": "https://pro.arcgis.com/en/pro-app/tool-reference/3d-analyst/how-hillshade-works.htm",
+      "status": "Verified"
+    },
+    "S34": {
+      "title": "Copernicus DEM: Global and European DEM",
+      "publisher": "Copernicus Data Space Ecosystem (ESA / EU)",
+      "url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "status": "Verified"
+    },
+    "S35": {
+      "title": "Copernicus DEM on the Registry of Open Data on AWS",
+      "publisher": "AWS Open Data",
+      "url": "https://registry.opendata.aws/copernicus-dem/",
+      "status": "Verified"
+    },
+    "S33": {
+      "title": "Avalanche prone locations",
+      "publisher": "WSL Institute for Snow and Avalanche Research SLF",
+      "url": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/about-the-avalanche-bulletin/avalanche-prone-locations/",
+      "status": "Verified"
+    },
+    "S42": {
+      "title": "Lantow, B. (2020). Maps and Tracks: Accuracy, Precision, and your Phone GPS (Part 2)",
+      "publisher": "CalTopo (blog; practitioner source, not authoritative)",
+      "url": "https://blog.caltopo.com/2020/10/12/2232/",
+      "status": "Verified"
+    },
+    "S39": {
+      "title": "Atit, K., Weisberg, S. M., Newcombe, N. S., & Shipley, T. F. (2016). Learning to interpret topographic maps: Understanding layered spatial information. Cognitive Research: Principles and Implications, 1, 2. doi:10.1186/s41235-016-0002-y",
+      "publisher": "Partial",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5256432",
+      "status": "Contour reading needs both decoding of the elevation code and 3D visualisation; pointing and tracing gestures on contour lines helped more than text-only; language that highlights elevation improved elevation items. Sample: 272 female undergraduates, so generalisation is limited"
+    },
+    "S40": {
+      "title": "Clark, D., Reynolds, S., Lemanowski, V., et al. (2008). University Students' Conceptualization and Interpretation of Topographic Maps. International Journal of Science Education, 30, 377–408",
+      "publisher": "Verified (abstract)",
+      "url": "https://serc.carleton.edu/resources/40065.html",
+      "status": "Students often do well on pretests through reasonable guesses, but this is not integrated understanding; common misconception: contour spacing indicates elevation rather than slope"
+    },
+    "S41": {
+      "title": "Mayer, R. E. (2023). Research-Based Principles for Designing Multimedia Instruction. In Overson et al. (Eds.), In Their Own Words… (pp. 143–156). APA Division 2",
+      "publisher": "Verified",
+      "url": "https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-research-based-principles-for-designing-multimedia-instruction-mayer.pdf",
+      "status": "13 principles with effect sizes: coherence, signalling, redundancy, spatial and temporal contiguity, segmenting, pre-training, modality, personalisation, voice, embodiment, image, generative activity"
+    },
+    "S43": {
+      "title": "How Do People Use and Interpret Topographic Maps?",
+      "publisher": "Verified (intro page only; author not stated on page)",
+      "url": "https://www.ldeo.columbia.edu/~kastens/curriculum/maptutorial/Unit3_intro.html",
+      "status": "Instructors observe that many students have trouble understanding topographic maps"
+    },
+    "S37": {
+      "title": "Ganić, A., Milutinović, A., & Trifunović, P. (2012). The new state reference system of the Republic of Serbia and division into map and layout series (Novi državni referentni sistem Republike Srbije i podela na listove karata i planova). Podzemni radovi, 21, 177–191",
+      "publisher": "Verified (abstract)",
+      "url": "https://ume.rgf.bg.ac.rs/index.php/ume/article/view/77",
+      "status": "Serbia's new state reference systems are based on ETRS89 (GRS80 ellipsoid) and use the UTM projection; this changed sheet division of maps and plans"
+    },
+    "S44": {
+      "title": "Tell Google about localized versions of your page",
+      "publisher": "Google Search Central",
+      "url": "https://developers.google.com/search/docs/specialty/international/localized-versions",
+      "status": "Partial (about 80% verbatim; script-subtag guidance came from the summarised part)"
+    },
+    "S45": {
+      "title": "Understanding SC 2.5.8 Target Size (Minimum)",
+      "publisher": "W3C WAI",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum",
+      "status": "Verified"
+    },
+    "S46": {
+      "title": "Serbian: extended Latin and Cyrillic",
+      "publisher": "type.today",
+      "url": "https://type.today/en/journal/serbian",
+      "status": "Verified"
+    },
+    "S47": {
+      "title": "Cyrillic script variations and the importance of localisation",
+      "publisher": "MyFonts (Monotype)",
+      "url": "https://www.myfonts.com/a/font/content/cyrillic-script-variations-and-the-importance-of-localisation",
+      "status": "Verified"
+    },
+    "S48": {
+      "title": "Constitution of the Republic of Serbia (2006), Art. 10",
+      "publisher": "Constitute Project (English translation)",
+      "url": "https://www.constituteproject.org/constitution/Serbia_2006?lang=en",
+      "status": "Partial (first ~30% verbatim; Art. 10 within it)"
+    },
+    "S49": {
+      "title": "Guth, P. L. et al. (2021). Digital elevation models: Terminology and definitions. Remote Sensing 13(18), 3581. doi:10.3390/rs13183581",
+      "publisher": "USGS publication record",
+      "url": "https://www.usgs.gov/publications/digital-elevation-models-terminology-and-definitions",
+      "status": "Verified (abstract)"
+    },
+    "S50": {
+      "title": "Stevens, Smith & Bianchetti (2012). Mapping Our Changing World, 8.5 Glossary",
+      "publisher": "Penn State GEOG 160",
+      "url": "https://courses.ems.psu.edu/geog160/node/1970",
+      "status": "Verified"
+    },
+    "S51": {
+      "title": "Kennelly, P. (2017). Terrain Representation (CV-04-014). GIS&T Body of Knowledge. doi:10.22224/gistbok/2017.4.9",
+      "publisher": "UCGIS",
+      "url": "https://gistbok-ltb.ucgis.org/current/print/concept/CV-04-014",
+      "status": "Verified"
+    },
+    "S52": {
+      "title": "EarthWord: Prominence (22 Feb 2016)",
+      "publisher": "USGS",
+      "url": "https://www.usgs.gov/news/earthword-%E2%80%93-prominence",
+      "status": "Verified"
+    },
+    "S53": {
+      "title": "Hohman, Conlen, Heer & Chau (2020). Communicating with Interactive Articles. Distill. doi:10.23915/distill.00028",
+      "publisher": "Distill",
+      "url": "https://distill.pub/2020/communicating-with-interactive-articles/",
+      "status": "Partial (first ~half verbatim)"
+    },
+    "S54": {
+      "title": "Olah & Carter (2017). Research Debt. Distill. doi:10.23915/distill.00005",
+      "publisher": "Distill",
+      "url": "https://distill.pub/2017/research-debt/",
+      "status": "Verified"
+    },
+    "S55": {
+      "title": "Victor, B. (2011). Explorable Explanations",
+      "publisher": "worrydream.com",
+      "url": "https://worrydream.com/ExplorableExplanations/",
+      "status": "Verified"
+    },
+    "S56": {
+      "title": "Patterson, T. Shaded Relief and Maps and data",
+      "publisher": "shadedrelief.com (US NPS cartographer)",
+      "url": "https://www.shadedrelief.com/index.html",
+      "status": "Verified (project descriptions; no explicit style principles stated)"
+    },
+    "S57": {
+      "title": "National map (8 Jan 2024)",
+      "publisher": "swisstopo",
+      "url": "https://www.swisstopo.admin.ch/en/national-map",
+      "status": "Verified"
+    },
+    "S58": {
+      "title": "Frey, F. Casting light on relief map shading (Jan 2024)",
+      "publisher": "Swiss National Museum blog (originally swisstopo)",
+      "url": "https://blog.nationalmuseum.ch/en/2024/01/casting-light-on-relief-map-shading/",
+      "status": "Verified"
+    },
+    "S59": {
+      "title": "ColorBrewer: Learn more about schemes",
+      "publisher": "ColorBrewer (C. Brewer, Penn State)",
+      "url": "https://colorbrewer2.org/learnmore/schemes.html",
+      "status": "Verified"
+    },
+    "S60": {
+      "title": "Fontsource web-font packages (npm `@fontsource/`, v5.3.x), Cyrillic 400 subsets",
+      "publisher": "Fontsource",
+      "url": null,
+      "status": "**Inspected by us** 2026-11-27 with fontTools: presence of an `SRB` language system with `locl` in the GSUB Cyrillic script"
+    },
+    "S61": {
+      "title": "Holscher, E. (7 Jan 2025). Everything Bartosz Ciechanowski makes is gold",
+      "publisher": "ericholscher.com",
+      "url": "https://ericholscher.com/blog/2025/jan/7/everything-bartosz-ciechanowski-makes/",
+      "status": "Verified"
+    },
+    "S62": {
+      "title": "Are US Topo maps copyrighted?",
+      "publisher": "USGS",
+      "url": "https://www.usgs.gov/faqs/are-us-topo-maps-copyrighted",
+      "status": "Verified 2026-11-27"
+    },
+    "S63": {
+      "title": "Crediting USGS",
+      "publisher": "USGS",
+      "url": "https://www.usgs.gov/information-policies-and-instructions/crediting-usgs",
+      "status": "Verified 2026-11-27"
+    },
+    "S64": {
+      "title": "Terms of use for free geodata and geoservices (OGD)",
+      "publisher": "swisstopo",
+      "url": "https://www.swisstopo.admin.ch/ogd-conditions",
+      "status": "Verified 2026-11-27"
+    },
+    "S65": {
+      "title": "Source reference for swisstopo OGD",
+      "publisher": "swisstopo",
+      "url": "https://www.swisstopo.admin.ch/en/source-reference-ogd-swisstopo",
+      "status": "Verified 2026-11-27"
+    },
+    "S66": {
+      "title": "Swiss Map Raster 25",
+      "publisher": "swisstopo",
+      "url": "https://www.swisstopo.admin.ch/en/national-map-swiss-map-raster-25",
+      "status": "Verified 2026-11-27"
+    }
+  }
+}

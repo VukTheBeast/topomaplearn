@@ -1,0 +1,1371 @@
+{
+  "$schema": "../schema/lesson.schema.json",
+  "schemaVersion": 1,
+  "id": "lesson.contour-lines.understanding",
+  "slug": "contour-lines",
+  "number": "2.1",
+  "level": 1,
+  "module": "M2",
+  "status": {
+    "content": "draft",
+    "serbian": "unreviewed",
+    "note": "Serbian is an unreviewed draft (D10). Three glossary terms and three explanations still need sources (phase-3-decisions.md §6)."
+  },
+  "title": {
+    "en": "Understanding contour lines",
+    "sr": "Разумевање изохипси"
+  },
+  "summary": {
+    "en": "Learn what contour lines are, how to read their interval, what their spacing says about steepness and how their shape shows valleys and spurs.",
+    "sr": "Научите шта су изохипсе, како се чита еквидистанца, шта размак говори о нагибу и како облик показује долине и косе."
+  },
+  "minutes": 26,
+  "terrain": "island",
+  "objectives": [
+    {
+      "id": "O1",
+      "text": {
+        "en": "Explain that a contour line joins points of equal elevation, and identify points that lie at the same elevation.",
+        "sr": "Објасните да изохипса спаја тачке исте надморске висине и препознајте тачке на истој висини."
+      }
+    },
+    {
+      "id": "O2",
+      "text": {
+        "en": "Find a map’s contour interval and use index contours to read the elevation of any contour.",
+        "sr": "Пронађите еквидистанцу карте и помоћу главних изохипси очитајте висину било које изохипсе."
+      }
+    },
+    {
+      "id": "O3",
+      "text": {
+        "en": "Judge which of two slopes is steeper from contour spacing, without confusing spacing with height.",
+        "sr": "Процените која је од две падине стрмија на основу размака изохипси, а да не помешате размак са висином."
+      }
+    },
+    {
+      "id": "O4",
+      "text": {
+        "en": "Tell a valley from a ridge or spur by the direction in which the contours bend.",
+        "sr": "Разликујте долину од гребена или косе по смеру у коме се изохипсе савијају."
+      }
+    },
+    {
+      "id": "O5",
+      "text": {
+        "en": "Match a line drawn across a contour map to its terrain cross-section.",
+        "sr": "Повежите линију на карти са изохипсама са одговарајућим профилом терена."
+      }
+    }
+  ],
+  "parts": [
+    {
+      "n": 1,
+      "name": {
+        "en": "Slicing the hill",
+        "sr": "Пресецање брда"
+      }
+    },
+    {
+      "n": 2,
+      "name": {
+        "en": "Interval and index contours",
+        "sr": "Еквидистанца и главне изохипсе"
+      }
+    },
+    {
+      "n": 3,
+      "name": {
+        "en": "Spacing and shape",
+        "sr": "Размак и облик"
+      }
+    },
+    {
+      "n": 4,
+      "name": {
+        "en": "Cross-section and a real map",
+        "sr": "Профил и права карта"
+      }
+    }
+  ],
+  "figureDefaults": {
+    "interval": 20,
+    "indexEvery": 5,
+    "water": 0,
+    "contourMode": "all",
+    "hillshade": true,
+    "labels": true,
+    "tilt": 58,
+    "azimuth": 160,
+    "tool": "pin",
+    "ve": 1,
+    "pin": null,
+    "slice": null,
+    "drops": [],
+    "routes": [],
+    "hotspots": [],
+    "annotations": [],
+    "highlightLevels": [],
+    "dimOthers": false,
+    "names": true,
+    "waterName": true
+  },
+  "routes": {
+    "east": {
+      "pts": [
+        {
+          "x": 2790,
+          "y": 1250
+        },
+        {
+          "x": 2250,
+          "y": 1270
+        }
+      ],
+      "label": {
+        "en": "E",
+        "sr": "И"
+      },
+      "name": {
+        "en": "East route",
+        "sr": "Источна стаза"
+      }
+    },
+    "west": {
+      "pts": [
+        {
+          "x": 250,
+          "y": 1290
+        },
+        {
+          "x": 900,
+          "y": 1320
+        },
+        {
+          "x": 1600,
+          "y": 1290
+        },
+        {
+          "x": 2250,
+          "y": 1270
+        }
+      ],
+      "label": {
+        "en": "W",
+        "sr": "З"
+      },
+      "name": {
+        "en": "West route",
+        "sr": "Западна стаза"
+      }
+    }
+  },
+  "steps": [
+    {
+      "id": "start",
+      "part": 1,
+      "type": "start",
+      "figure": {
+        "view": "auto"
+      }
+    },
+    {
+      "id": "predict",
+      "part": 1,
+      "type": "predict",
+      "title": {
+        "en": "Which route is steeper?",
+        "sr": "Која стаза је стрмија?"
+      },
+      "body": {
+        "en": "You want to reach North Peak. Two routes start at the shore. On this map, how would you tell which one is steeper before you go? Make a guess: it isn’t scored.",
+        "sr": "Желите да стигнете до Северног врха. Две стазе почињу на обали. Како бисте на овој карти, пре поласка, проценили која је стрмија? Претпоставите: ово се не оцењује."
+      },
+      "figure": {
+        "view": "map",
+        "state": {
+          "tool": "none",
+          "routes": [
+            {
+              "ref": "east"
+            },
+            {
+              "ref": "west"
+            }
+          ]
+        }
+      },
+      "item": {
+        "kind": "choice",
+        "unscored": true,
+        "saveAs": "prediction",
+        "options": [
+          {
+            "k": "east",
+            "label": {
+              "en": "East route",
+              "sr": "Источна стаза"
+            }
+          },
+          {
+            "k": "west",
+            "label": {
+              "en": "West route",
+              "sr": "Западна стаза"
+            }
+          },
+          {
+            "k": "unsure",
+            "label": {
+              "en": "Can’t tell yet",
+              "sr": "Још не могу да кажем"
+            }
+          }
+        ],
+        "after": {
+          "en": "Saved. You will check your answer in part 3.",
+          "sr": "Сачувано. Одговор ћете проверити у 3. делу."
+        }
+      }
+    },
+    {
+      "id": "pretrain",
+      "part": 1,
+      "type": "explain",
+      "title": {
+        "en": "Two words first",
+        "sr": "Прво две речи"
+      },
+      "body": {
+        "en": "{{t:elevation}} is height above a reference level, here sea level [S51]. A {{t:contour-line}} joins points of equal elevation [S01, S51]. Tap either word for its definition in all three languages.",
+        "sr": "{{t:elevation}} је висина изнад референтног нивоа, овде нивоа мора [S51]. {{t:contour-line}} спаја тачке исте надморске висине [S01, S51]. Додирните реч за дефиницију на сва три језика."
+      },
+      "figure": {
+        "view": "auto",
+        "state": {
+          "contourMode": "none"
+        }
+      }
+    },
+    {
+      "id": "raise",
+      "part": 1,
+      "type": "explore",
+      "title": {
+        "en": "Raise the water",
+        "sr": "Подигните воду"
+      },
+      "body": {
+        "en": "Each time the water stops at a level, its shoreline is drawn in magenta. When the water rises past it, the line stays behind in brown.",
+        "sr": "Сваки пут кад вода стане на неком нивоу, њена обала се исцрта магентом. Кад вода порасте изнад, линија остаје смеђа."
+      },
+      "task": {
+        "kind": "water-levels",
+        "levels": [
+          100,
+          200,
+          300
+        ],
+        "text": {
+          "en": "Raise the water to 100 m, 200 m and 300 m.",
+          "sr": "Подигните воду на 100 m, 200 m и 300 m."
+        }
+      },
+      "figure": {
+        "view": "auto",
+        "state": {
+          "contourMode": "history"
+        },
+        "controls": [
+          "water"
+        ]
+      }
+    },
+    {
+      "id": "explain-200",
+      "part": 1,
+      "type": "explain",
+      "title": {
+        "en": "Equal elevation",
+        "sr": "Иста висина"
+      },
+      "body": {
+        "en": "Every point on this line is at exactly 200 m. That is all a contour line means: equal elevation. Walk along it and you neither climb nor descend. Move the pin onto the line to check.",
+        "sr": "Свака тачка ове линије је на тачно 200 m. То је све што изохипса значи: иста висина. Ако ходате дуж ње, нити се пењете нити спуштате. Поставите ознаку на линију да проверите."
+      },
+      "figure": {
+        "view": "auto",
+        "state": {
+          "tilt": 40,
+          "pin": {
+            "x": 1122,
+            "y": 1270
+          },
+          "highlightLevels": [
+            200
+          ],
+          "dimOthers": true
+        }
+      }
+    },
+    {
+      "id": "explain-300",
+      "part": 1,
+      "type": "explain",
+      "title": {
+        "en": "Two high areas",
+        "sr": "Две узвишице"
+      },
+      "body": {
+        "en": "At 300 m the water splits the island in two: two separate high areas, North Peak and South Knoll. Each is circled by its own closed 300 m contour.",
+        "sr": "На 300 m вода дели острво на два дела: две одвојене узвишице, Северни врх и Јужни вис. Сваку окружује сопствена затворена изохипса од 300 m."
+      },
+      "figure": {
+        "view": "auto",
+        "state": {
+          "water": 300,
+          "contourMode": "history",
+          "tilt": 50,
+          "annotations": [
+            {
+              "x": 2250,
+              "y": 1270,
+              "text": {
+                "en": "North Peak",
+                "sr": "Северни врх"
+              },
+              "dx": 34,
+              "dy": -34
+            },
+            {
+              "x": 1960,
+              "y": 600,
+              "text": {
+                "en": "South Knoll",
+                "sr": "Јужни вис"
+              },
+              "dx": -40,
+              "dy": 34
+            }
+          ],
+          "showShoreline": true
+        },
+        "controls": [
+          "water"
+        ]
+      }
+    },
+    {
+      "id": "tilt",
+      "part": 1,
+      "type": "explore",
+      "title": {
+        "en": "Tilt the hill into a map",
+        "sr": "Нагните брдо у карту"
+      },
+      "body": {
+        "en": "Drag the view flat. As you look from straight above, the shading fades and the lines stay. This is the map: the same lines, seen from directly above.",
+        "sr": "Спустите поглед до краја. Кад гледате одозго, сенчење бледи, а линије остају. Ово је карта: исте линије, гледане одозго."
+      },
+      "task": {
+        "kind": "tilt-zero",
+        "text": {
+          "en": "Drag the tilt control all the way to “Map”.",
+          "sr": "Померите клизач нагиба до краја, до „Карта“."
+        },
+        "fallback": {
+          "en": "This device shows the map only. The map is the island seen from straight above.",
+          "sr": "Овај уређај приказује само карту. Карта је острво гледано одозго."
+        }
+      },
+      "figure": {
+        "view": "3d",
+        "controls": [
+          "tilt"
+        ]
+      }
+    },
+    {
+      "id": "p-same",
+      "part": 1,
+      "type": "practice",
+      "title": {
+        "en": "Same elevation",
+        "sr": "Иста висина"
+      },
+      "body": {
+        "en": "Tap the two points that are at the same elevation.",
+        "sr": "Додирните две тачке које су на истој висини."
+      },
+      "figure": {
+        "view": "map",
+        "state": {
+          "tool": "none",
+          "hotspots": [
+            {
+              "id": "A",
+              "label": "A",
+              "x": 1122,
+              "y": 1270
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "x": 2544,
+              "y": 1270
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "x": 1399,
+              "y": 600
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "x": 1960,
+              "y": 413
+            }
+          ]
+        }
+      },
+      "item": {
+        "kind": "hotspot",
+        "objective": "O1",
+        "answer": [
+          "A",
+          "B"
+        ],
+        "select": 2,
+        "correct": {
+          "en": "A and B both lie on the 200 m contour, on opposite sides of the island. Far apart on the map, same height.",
+          "sr": "A и B леже на изохипси од 200 m, на супротним странама острва. Далеко на карти, иста висина."
+        },
+        "byOption": {
+          "C": {
+            "en": "C is between the 180 m and 200 m contours: close to a line on the map, but not on one.",
+            "sr": "C је између изохипси од 180 m и 200 m: близу линије на карти, али не на њој."
+          },
+          "D": {
+            "en": "D is on the 220–240 m band near South Knoll, higher than A and B.",
+            "sr": "D је у појасу 220–240 m код Јужног виса, више од A и B."
+          }
+        }
+      }
+    },
+    {
+      "id": "interval",
+      "part": 2,
+      "type": "explore",
+      "title": {
+        "en": "Change the interval",
+        "sr": "Промените еквидистанцу"
+      },
+      "body": {
+        "en": "Try each interval. How many contour levels do you get? The island doesn’t change; only the map does.",
+        "sr": "Испробајте сваку еквидистанцу. Колико нивоа изохипси добијате? Острво се не мења, само карта."
+      },
+      "task": {
+        "kind": "intervals-tried",
+        "n": 3,
+        "text": {
+          "en": "Try at least three intervals.",
+          "sr": "Испробајте најмање три еквидистанце."
+        }
+      },
+      "figure": {
+        "view": "map-inset",
+        "controls": [
+          "interval"
+        ],
+        "countLevels": true
+      }
+    },
+    {
+      "id": "explain-interval",
+      "part": 2,
+      "type": "explain",
+      "title": {
+        "en": "Contour interval",
+        "sr": "Еквидистанца"
+      },
+      "body": {
+        "en": "The {{t:contour-interval}} is the difference in elevation between neighbouring contours. The mapmaker chooses it [S01, S50]. Real maps state it in the margin: USGS maps print it below the scale bar [S01]; swisstopo uses 10 m or 20 m depending on scale and region [S30, S31]; Ordnance Survey 1:25 000 maps normally use 10 m [S08]. Always read the margin. This map’s margin is under the figure.",
+        "sr": "{{t:contour-interval}} је разлика у висини између суседних изохипси. Бира је картограф [S01, S50]. Праве карте је наводе на ободу: карте [[USGS]] испод размерника [S01]; [[swisstopo]] користи 10 m или 20 m, зависно од размере и подручја [S30, S31]; карте [[Ordnance Survey]] 1:25 000 обично 10 m [S08]. Увек прочитајте обод. Обод ове карте је испод слике."
+      },
+      "figure": {
+        "view": "map",
+        "state": {
+          "tool": "none"
+        },
+        "pulseMargin": true
+      }
+    },
+    {
+      "id": "explain-index",
+      "part": 2,
+      "type": "explain",
+      "title": {
+        "en": "Index contours",
+        "sr": "Главне изохипсе"
+      },
+      "body": {
+        "en": "Every fifth line is drawn thicker and labelled: an {{t:index-contour}} [S02]. The thinner lines between are {{t:intermediate-contour|intermediate contours}} [S02]. Not every map uses every fifth line; check the legend.",
+        "sr": "Свака пета линија је дебља и има ознаку висине: то је {{t:index-contour}} [S02]. Тање линије између су {{t:intermediate-contour|основне изохипсе}} [S02]. Не користе све карте сваку пету линију; проверите легенду."
+      },
+      "figure": {
+        "view": "map",
+        "state": {
+          "tool": "none",
+          "highlightLevels": [
+            100,
+            200,
+            300,
+            400
+          ],
+          "dimOthers": true
+        }
+      }
+    },
+    {
+      "id": "worked-1",
+      "part": 2,
+      "type": "worked",
+      "step": 1,
+      "title": {
+        "en": "Worked example: read a contour",
+        "sr": "Решен пример: очитајте изохипсу"
+      },
+      "body": {
+        "en": "<b>1.</b> Find two neighbouring index contours: 200 m and 300 m.",
+        "sr": "<b>1.</b> Пронађите две суседне главне изохипсе: 200 m и 300 m."
+      },
+      "figure": {
+        "view": "map",
+        "state": {
+          "tool": "none",
+          "highlightLevels": [
+            200,
+            300
+          ],
+          "dimOthers": true
+        }
+      }
+    },
+    {
+      "id": "worked-2",
+      "part": 2,
+      "type": "worked",
+      "step": 2,
+      "title": {
+        "en": "Worked example: read a contour",
+        "sr": "Решен пример: очитајте изохипсу"
+      },
+      "body": {
+        "en": "<b>2.</b> Count the <b>gaps</b> between them, not the lines: 4 thin lines make 5 gaps. 100 m ÷ 5 = 20 m.",
+        "sr": "<b>2.</b> Бројте <b>размаке</b> између њих, не линије: 4 танке линије чине 5 размака. 100 m ÷ 5 = 20 m."
+      },
+      "figure": {
+        "view": "map",
+        "state": {
+          "tool": "none",
+          "highlightLevels": [
+            220,
+            240,
+            260,
+            280
+          ],
+          "dimOthers": true
+        }
+      }
+    },
+    {
+      "id": "worked-3",
+      "part": 2,
+      "type": "worked",
+      "step": 3,
+      "title": {
+        "en": "Worked example: read a contour",
+        "sr": "Решен пример: очитајте изохипсу"
+      },
+      "body": {
+        "en": "<b>3.</b> The third thin line above 200 m is 200 + 3 × 20 = 260 m.",
+        "sr": "<b>3.</b> Трећа танка линија изнад 200 m је 200 + 3 × 20 = 260 m."
+      },
+      "figure": {
+        "view": "map",
+        "state": {
+          "tool": "none",
+          "highlightLevels": [
+            260
+          ],
+          "dimOthers": true
+        }
+      }
+    },
+    {
+      "id": "p-read",
+      "part": 2,
+      "type": "practice",
+      "title": {
+        "en": "Read the highlighted contour",
+        "sr": "Очитајте истакнуту изохипсу"
+      },
+      "body": {
+        "en": "What is the elevation of the magenta contour? Use the labelled index contours and the interval in the margin.",
+        "sr": "Која је висина магента изохипсе? Користите означене главне изохипсе и еквидистанцу са обода."
+      },
+      "figure": {
+        "view": "map",
+        "state": {
+          "tool": "none",
+          "highlightLevels": [
+            340
+          ]
+        }
+      },
+      "item": {
+        "kind": "numeric",
+        "objective": "O2",
+        "answer": 340,
+        "tol": 0,
+        "unit": "m",
+        "correct": {
+          "en": "Index contour 300 m, then two intervals of 20 m: 340 m.",
+          "sr": "Главна изохипса 300 m, па два размака од 20 m: 340 m."
+        },
+        "wrong": [
+          {
+            "v": 360,
+            "fb": {
+              "en": "Close: count gaps, not lines. The magenta line is the second line above 300 m, so 300 + 2 × 20.",
+              "sr": "Близу: бројте размаке, не линије. Магента линија је друга изнад 300 m, дакле 300 + 2 × 20."
+            }
+          }
+        ],
+        "generic": {
+          "en": "Start from the nearest labelled index contour below (300 m) and add one interval (20 m) for each line you cross.",
+          "sr": "Почните од најближе означене главне изохипсе испод (300 m) и додајте једну еквидистанцу (20 m) за сваку линију."
+        }
+      }
+    },
+    {
+      "id": "p-fence",
+      "part": 2,
+      "type": "practice",
+      "title": {
+        "en": "Lines and gaps",
+        "sr": "Линије и размаци"
+      },
+      "body": {
+        "en": "On a different map, index contours are at 500 m and 600 m, with four thin lines between them. What is the contour interval?",
+        "sr": "На другој карти главне изохипсе су на 500 m и 600 m, а између њих су четири танке линије. Колика је еквидистанца?"
+      },
+      "figure": {
+        "view": "map",
+        "state": {
+          "tool": "none",
+          "highlightLevels": [
+            200,
+            300
+          ],
+          "dimOthers": true
+        }
+      },
+      "item": {
+        "kind": "numeric",
+        "objective": "O2",
+        "answer": 20,
+        "tol": 0,
+        "unit": "m",
+        "correct": {
+          "en": "Four lines make five gaps: 100 m ÷ 5 = 20 m.",
+          "sr": "Четири линије чине пет размака: 100 m ÷ 5 = 20 m."
+        },
+        "wrong": [
+          {
+            "v": 25,
+            "fb": {
+              "en": "Four lines between make <b>five</b> gaps. Divide by the gaps, not the lines.",
+              "sr": "Четири линије између чине <b>пет</b> размака. Делите бројем размака, не линија."
+            }
+          },
+          {
+            "v": 100,
+            "fb": {
+              "en": "100 m is the step between index contours, not between neighbouring lines.",
+              "sr": "100 m је размак између главних изохипси, а не између суседних линија."
+            }
+          }
+        ],
+        "generic": {
+          "en": "Divide the difference between the index contours (100 m) by the number of gaps.",
+          "sr": "Поделите разлику између главних изохипси (100 m) бројем размака."
+        }
+      }
+    },
+    {
+      "id": "walk",
+      "part": 3,
+      "type": "explore",
+      "title": {
+        "en": "Walk both routes",
+        "sr": "Прођите обе стазе"
+      },
+      "body": {
+        "en": "In part 1 you predicted {prediction}. Let’s check. Walk each route to the top and watch its cross-section grow.",
+        "sr": "У 1. делу сте претпоставили: {prediction}. Хајде да проверимо. Прођите сваку стазу до врха и пратите како расте њен профил."
+      },
+      "task": {
+        "kind": "walk-both",
+        "text": {
+          "en": "Walk both routes to the summit.",
+          "sr": "Прођите обе стазе до врха."
+        }
+      },
+      "figure": {
+        "view": "map",
+        "state": {
+          "tool": "none",
+          "routes": [
+            {
+              "ref": "east"
+            },
+            {
+              "ref": "west"
+            }
+          ]
+        },
+        "controls": [
+          "walk"
+        ],
+        "profile": "routes"
+      }
+    },
+    {
+      "id": "explain-spacing",
+      "part": 3,
+      "type": "explain",
+      "title": {
+        "en": "Spacing shows steepness",
+        "sr": "Размак показује нагиб"
+      },
+      "body": {
+        "en": "Both routes climb from the shore to the summit, crossing the same 20 contour lines (20 m to 400 m). What differs is how far apart those lines are. Lines close together: elevation changes quickly over a short distance, so the ground is <b>steep</b>. Lines far apart: <b>gentle</b> [S01, S08, S11, S31].",
+        "sr": "Обе стазе се пењу од обале до врха и прелазе истих 20 изохипси (од 20 m до 400 m). Разликује се колико су те линије размакнуте. Збијене линије: висина се брзо мења на кратком растојању, терен је <b>стрм</b>. Размакнуте линије: <b>благ</b> [S01, S08, S11, S31]."
+      },
+      "figure": {
+        "view": "map",
+        "state": {
+          "tool": "none",
+          "routes": [
+            {
+              "ref": "east",
+              "active": true
+            },
+            {
+              "ref": "west"
+            }
+          ]
+        },
+        "profile": "routes-full"
+      }
+    },
+    {
+      "id": "misconception",
+      "part": 3,
+      "type": "misconception",
+      "title": {
+        "en": "Spacing is not height",
+        "sr": "Размак није висина"
+      },
+      "body": {
+        "en": "A common mistake is to read closely spaced lines as <i>high</i> ground [S40]. Spacing tells you about <b>steepness</b>, not height. Height comes from the contour <b>values</b>. Here, point P is high and gentle; point Q is low and steep.",
+        "sr": "Честа грешка је да се збијене линије читају као <i>висок</i> терен [S40]. Размак говори о <b>нагибу</b>, не о висини. Висину дају <b>вредности</b> изохипси. Овде је тачка P висока и блага, а тачка Q ниска и стрма."
+      },
+      "figure": {
+        "view": "map",
+        "state": {
+          "tool": "none",
+          "annotations": [
+            {
+              "x": 2011,
+              "y": 1270,
+              "text": {
+                "en": "P · 390 m · gentle",
+                "sr": "P · 390 m · благо"
+              },
+              "dx": -30,
+              "dy": -46,
+              "signal": true
+            },
+            {
+              "x": 2635,
+              "y": 1270,
+              "text": {
+                "en": "Q · 120 m · steep",
+                "sr": "Q · 120 m · стрмо"
+              },
+              "dx": 24,
+              "dy": 46,
+              "signal": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "p-steeper",
+      "part": 3,
+      "type": "practice",
+      "title": {
+        "en": "Steeper?",
+        "sr": "Стрмије?"
+      },
+      "body": {
+        "en": "Which point is on steeper ground, A or B?",
+        "sr": "Која тачка је на стрмијем терену, A или B?"
+      },
+      "figure": {
+        "view": "map",
+        "state": {
+          "tool": "none",
+          "hotspots": [
+            {
+              "id": "A",
+              "label": "A",
+              "x": 2635,
+              "y": 1270
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "x": 2011,
+              "y": 1270
+            }
+          ]
+        }
+      },
+      "item": {
+        "kind": "choice",
+        "objective": "O3",
+        "answer": "A",
+        "saveAs": "steeper",
+        "options": [
+          {
+            "k": "A",
+            "label": {
+              "en": "A",
+              "sr": "A"
+            }
+          },
+          {
+            "k": "B",
+            "label": {
+              "en": "B",
+              "sr": "B"
+            }
+          }
+        ],
+        "correct": {
+          "en": "A: the contours there are closest together.",
+          "sr": "A: тамо су изохипсе најгушће."
+        },
+        "byOption": {
+          "B": {
+            "en": "B is high, but the contours around it are far apart: gentle ground. Steepness comes from spacing.",
+            "sr": "B је високо, али су изохипсе око ње размакнуте: благ терен. Нагиб се чита из размака."
+          }
+        }
+      }
+    },
+    {
+      "id": "p-higher",
+      "part": 3,
+      "type": "practice",
+      "title": {
+        "en": "Higher?",
+        "sr": "Више?"
+      },
+      "body": {
+        "en": "Same two points. Which one is higher?",
+        "sr": "Исте две тачке. Која је виша?"
+      },
+      "figure": {
+        "view": "map",
+        "state": {
+          "tool": "none",
+          "hotspots": [
+            {
+              "id": "A",
+              "label": "A",
+              "x": 2635,
+              "y": 1270
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "x": 2011,
+              "y": 1270
+            }
+          ]
+        }
+      },
+      "item": {
+        "kind": "choice",
+        "objective": "O3",
+        "answer": "B",
+        "options": [
+          {
+            "k": "A",
+            "label": {
+              "en": "A",
+              "sr": "A"
+            }
+          },
+          {
+            "k": "B",
+            "label": {
+              "en": "B",
+              "sr": "B"
+            }
+          }
+        ],
+        "correct": {
+          "en": "B: read the contour values, about 390 m against 120 m.",
+          "sr": "B: прочитајте вредности изохипси, око 390 m наспрам 120 m."
+        },
+        "byOption": {
+          "A": {
+            "en": "A is where the lines are closest, which means steep, not high. Read the values: A is about 120 m, B about 390 m.",
+            "sr": "A је тамо где су линије најгушће, што значи стрмо, не високо. Прочитајте вредности: A је око 120 m, B око 390 m."
+          }
+        },
+        "misconception": {
+          "ifSelf": "A",
+          "ifSaved": {
+            "steeper": "A"
+          },
+          "text": {
+            "en": "You chose A for both questions. That is the “spacing means height” mix-up [S40]: close lines show steep ground; the numbers show height.",
+            "sr": "Изабрали сте A у оба питања. То је забуна „размак значи висина“ [S40]: збијене линије показују стрм терен, а бројеви висину."
+          }
+        }
+      }
+    },
+    {
+      "id": "rain",
+      "part": 3,
+      "type": "explore",
+      "title": {
+        "en": "Drop rain on the V shapes",
+        "sr": "Пустите кишу на облике V"
+      },
+      "body": {
+        "en": "Tap to drop rain where the contours bend into a V: once in the west valley, once on the south-west spur. Watch where the water goes.",
+        "sr": "Додирните да пустите кап тамо где се изохипсе савијају у V: једном у западној долини, једном на југозападној коси. Пратите куда вода тече."
+      },
+      "task": {
+        "kind": "rain-zones",
+        "zones": [
+          {
+            "id": "valley",
+            "label": {
+              "en": "valley",
+              "sr": "долина"
+            },
+            "ax": 1700,
+            "ay": 890,
+            "bx": 400,
+            "by": 835,
+            "r": 170
+          },
+          {
+            "id": "spur",
+            "label": {
+              "en": "spur",
+              "sr": "коса"
+            },
+            "ax": 1900,
+            "ay": 555,
+            "bx": 1150,
+            "by": 245,
+            "r": 140
+          }
+        ],
+        "text": {
+          "en": "Drop rain in the valley and on the spur.",
+          "sr": "Пустите кап у долину и на косу."
+        }
+      },
+      "figure": {
+        "view": "map-inset",
+        "state": {
+          "tool": "rain"
+        }
+      }
+    },
+    {
+      "id": "explain-v",
+      "part": 3,
+      "type": "explain",
+      "title": {
+        "en": "Valleys and spurs",
+        "sr": "Долине и косе"
+      },
+      "body": {
+        "en": "Where contours bend into a V that points <b>uphill</b>, toward higher values, you are in a {{t:valley}}. Water collects there; streams usually run along valley bottoms [S08]. Where the V points <b>downhill</b>, you are on a {{t:spur}}: the ground falls away on both sides [S08]. Between the two summits the ridge dips to 252 m: a {{t:saddle}}, taught in lesson 3.3.",
+        "sr": "Где се изохипсе савијају у V окренуто <b>узбрдо</b>, ка већим вредностима, налазите се у {{t:valley|долини}}. Ту се вода скупља; потоци обично теку дном долине [S08]. Где V показује <b>низбрдо</b>, на {{t:spur|коси}} сте: терен пада на обе стране [S08]. Између два врха гребен се спушта на 252 m: то је {{t:saddle|седло}}, о коме учите у лекцији 3.3."
+      },
+      "note": {
+        "en": "Not yet stated: “raindrops cross contours at right angles”. A citation is still needed (pilot §10 item 2), so the prototype shows it without stating it as a rule.",
+        "sr": "Још није наведено правило „кап сече изохипсе под правим углом“. Потребан је извор (пилот §10, ставка 2)."
+      },
+      "figure": {
+        "view": "map",
+        "state": {
+          "tool": "none",
+          "annotations": [
+            {
+              "x": 975,
+              "y": 860,
+              "text": {
+                "en": "Valley: V points uphill",
+                "sr": "Долина: V узбрдо"
+              },
+              "dx": 20,
+              "dy": -60,
+              "signal": true
+            },
+            {
+              "x": 1515,
+              "y": 400,
+              "text": {
+                "en": "Spur: V points downhill",
+                "sr": "Коса: V низбрдо"
+              },
+              "dx": -30,
+              "dy": 50,
+              "signal": true
+            },
+            {
+              "x": 2030,
+              "y": 820,
+              "text": {
+                "en": "Saddle 252 m",
+                "sr": "Седло 252 m"
+              },
+              "dx": 40,
+              "dy": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "p-valley",
+      "part": 3,
+      "type": "practice",
+      "title": {
+        "en": "Valley or spur?",
+        "sr": "Долина или коса?"
+      },
+      "body": {
+        "en": "Tap the valley. Use the contour values to tell which way each V points.",
+        "sr": "Додирните долину. Помоћу вредности изохипси одредите на коју страну показује свако V."
+      },
+      "figure": {
+        "view": "map",
+        "state": {
+          "tool": "none",
+          "hotspots": [
+            {
+              "id": "A",
+              "label": "A",
+              "x": 1650,
+              "y": 455
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "x": 1400,
+              "y": 878
+            }
+          ],
+          "stream": false
+        }
+      },
+      "item": {
+        "kind": "hotspot",
+        "objective": "O4",
+        "answer": [
+          "B"
+        ],
+        "select": 1,
+        "correct": {
+          "en": "B: the contours bend into a V that points uphill, toward higher values. That is a valley [S08].",
+          "sr": "B: изохипсе се савијају у V које показује узбрдо, ка већим вредностима. То је долина [S08]."
+        },
+        "byOption": {
+          "A": {
+            "en": "A is on the spur: its V points downhill, toward lower values. Read the values to see which way is uphill [S08].",
+            "sr": "A је на коси: њено V показује низбрдо, ка мањим вредностима. Прочитајте вредности да видите куда је узбрдо [S08]."
+          }
+        }
+      }
+    },
+    {
+      "id": "deeper",
+      "part": 3,
+      "type": "deeper",
+      "title": {
+        "en": "Why spacing shows slope",
+        "sr": "Зашто размак показује нагиб"
+      },
+      "body": {
+        "en": "Between two neighbouring contours the ground rises by one interval (CI). If the slope angle is θ, the horizontal distance between them is <span class=\"data\">d = CI ÷ tan θ</span>. Halve the spacing and the gradient doubles. Gradient % = tan θ × 100 [S27].",
+        "sr": "Између две суседне изохипсе терен се подигне за једну еквидистанцу ([[CI]]). Ако је угао нагиба θ, хоризонтално растојање између њих је <span class=\"data\">[[d = CI ÷ tan θ]]</span>. Преполовите размак и нагиб се удвостручи. Нагиб % = [[tan θ × 100]] [S27]."
+      },
+      "calc": true,
+      "optional": true,
+      "figure": {
+        "view": "map",
+        "state": {
+          "pin": {
+            "x": 2635,
+            "y": 1270
+          }
+        }
+      }
+    },
+    {
+      "id": "slice",
+      "part": 4,
+      "type": "explore",
+      "title": {
+        "en": "Slice the hill",
+        "sr": "Пресеците брдо"
+      },
+      "body": {
+        "en": "Drag a line across the map, from West Bay to North Peak. The cross-section appears below, with a tick wherever your line crosses a contour. In 3D, a vertical plane cuts the hill along the same line.",
+        "sr": "Превуците линију преко карте, од Западног залива до Северног врха. Испод се појављује профил, са цртицом где год линија пресеца изохипсу. У 3Д вертикална раван сече брдо дуж исте линије."
+      },
+      "task": {
+        "kind": "slice-min",
+        "crossings": 10,
+        "text": {
+          "en": "Draw a line that crosses at least 10 contours.",
+          "sr": "Нацртајте линију која пресеца најмање 10 изохипси."
+        },
+        "keys": {
+          "en": "Keyboard: move the pin with the arrow keys, press L to start the line, move, press L again.",
+          "sr": "Тастатура: стрелицама померите ознаку, L започиње линију, померите, па поново L."
+        }
+      },
+      "figure": {
+        "view": "both",
+        "state": {
+          "tilt": 50,
+          "tool": "slice"
+        },
+        "profile": "slice"
+      }
+    },
+    {
+      "id": "explain-section",
+      "part": 4,
+      "type": "explain",
+      "title": {
+        "en": "A section from contours",
+        "sr": "Профил из изохипси"
+      },
+      "body": {
+        "en": "Each tick is a contour crossing: a known elevation at a known distance. Join them and you have the shape of the ground along your line. Where ticks crowd together, the section is steep. This section is drawn at true scale (Vertical ×1). Many profiles stretch the vertical to show detail; they must say so ({{t:vertical-exaggeration}} [S50]).",
+        "sr": "Свака цртица је пресек са изохипсом: позната висина на познатом растојању. Спојите их и добијате облик терена дуж линије. Где су цртице збијене, профил је стрм. Овај профил је у правој размери (вертикално ×1). Многи профили развлаче вертикалу да покажу детаље; то морају да наведу ({{t:vertical-exaggeration}} [S50])."
+      },
+      "note": {
+        "en": "Source still needed for the profile-construction method (pilot §10 item 3).",
+        "sr": "Још је потребан извор за поступак конструкције профила (пилот §10, ставка 3)."
+      },
+      "figure": {
+        "view": "map",
+        "state": {
+          "tool": "slice",
+          "slice": {
+            "a": {
+              "x": 420,
+              "y": 790
+            },
+            "b": {
+              "x": 2250,
+              "y": 1270
+            }
+          }
+        },
+        "profile": "slice"
+      }
+    },
+    {
+      "id": "p-section",
+      "part": 4,
+      "type": "practice",
+      "title": {
+        "en": "Which cross-section?",
+        "sr": "Који профил?"
+      },
+      "body": {
+        "en": "The line runs from A on the east shore, over North Peak, to B on the west shore. Which cross-section belongs to it, read from A to B? All three are drawn at true scale.",
+        "sr": "Линија иде од A на источној обали, преко Северног врха, до B на западној обали. Који профил јој припада, читано од A до B? Сва три су у правој размери."
+      },
+      "figure": {
+        "view": "map",
+        "state": {
+          "tool": "none",
+          "slice": {
+            "a": {
+              "x": 2800,
+              "y": 1270
+            },
+            "b": {
+              "x": 300,
+              "y": 1270
+            }
+          }
+        }
+      },
+      "item": {
+        "kind": "profile-match",
+        "objective": "O5",
+        "line": {
+          "a": {
+            "x": 2800,
+            "y": 1270
+          },
+          "b": {
+            "x": 300,
+            "y": 1270
+          }
+        },
+        "order": [
+          "mirror",
+          "true",
+          "uniform"
+        ],
+        "answer": "true",
+        "correct": {
+          "en": "Right. It starts steep near A, where the contours are tightest, then falls gently toward B, where they are far apart.",
+          "sr": "Тачно. Почиње стрмо код A, где су изохипсе најгушће, а затим се благо спушта ка B, где су размакнуте."
+        },
+        "byOption": {
+          "mirror": {
+            "en": "This is the right shape read backwards, from B to A. The section starts at A, on the steep east shore.",
+            "sr": "Ово је прави облик прочитан уназад, од B ка A. Профил почиње код A, на стрмој источној обали."
+          },
+          "uniform": {
+            "en": "The heights are right, but both sides slope evenly. Near A the contours are much closer together than toward B, so that side must be steeper.",
+            "sr": "Висине су тачне, али обе стране имају једнак нагиб. Код A су изохипсе много гушће него ка B, па та страна мора бити стрмија."
+          }
+        }
+      }
+    },
+    {
+      "id": "transfer",
+      "part": 4,
+      "type": "transfer",
+      "title": {
+        "en": "Transfer: a real map",
+        "sr": "Пренос: права карта"
+      },
+      "body": {
+        "en": "In the finished lesson, this step uses a crop of a published national topographic map with its own legend and margin: find the interval, pick the steepest section of a trail, tap the valley with the stream.",
+        "sr": "У завршеној лекцији овај корак користи исечак објављене државне топографске карте са сопственом легендом и ободом: пронађите еквидистанцу, изаберите најстрмији део стазе, додирните долину са потоком."
+      },
+      "pending": {
+        "en": "Not built: the real map crop is approved in principle (D-P10) but its source, licence, attribution and reference system are not yet verified. No placeholder map is shown, so nothing synthetic is presented as real.",
+        "sr": "Није направљено: исечак праве карте је начелно одобрен (D-P10), али извор, лиценца, ауторство и референтни систем још нису проверени. Не приказује се замена, да ништа синтетичко не би изгледало као право."
+      },
+      "figure": {
+        "view": "map",
+        "state": {
+          "tool": "none"
+        }
+      }
+    },
+    {
+      "id": "check-gradient",
+      "part": 4,
+      "type": "check",
+      "title": {
+        "en": "Lesson check (sample)",
+        "sr": "Провера (пример)"
+      },
+      "body": {
+        "en": "Trail A climbs from 200 m to 300 m over 1,000 m horizontal; trail B over 350 m. What is trail B’s average gradient, in percent?",
+        "sr": "Стаза A се пење са 200 m на 300 m на 1.000 m хоризонтално; стаза B на 350 m. Колики је просечни нагиб стазе B у процентима?"
+      },
+      "figure": {
+        "view": "map",
+        "state": {
+          "tool": "none"
+        }
+      },
+      "item": {
+        "kind": "numeric",
+        "objective": "O3",
+        "answer": 28.6,
+        "tol": 2,
+        "unit": "%",
+        "correct": {
+          "en": "100 m rise ÷ 350 m run × 100 ≈ 29%. Trail A: 100 ÷ 1,000 × 100 = 10%, so B is steeper [S27].",
+          "sr": "Успон 100 m ÷ 350 m × 100 ≈ 29%. Стаза A: 100 ÷ 1.000 × 100 = 10%, па је B стрмија [S27]."
+        },
+        "wrong": [
+          {
+            "v": 35,
+            "fb": {
+              "en": "That is run ÷ rise (350 ÷ 100 ÷ 10). Gradient is rise ÷ run × 100.",
+              "sr": "То је хоризонтала ÷ успон. Нагиб је успон ÷ хоризонтала × 100."
+            }
+          },
+          {
+            "v": 350,
+            "fb": {
+              "en": "That is run ÷ rise × 100. Gradient is rise ÷ run × 100.",
+              "sr": "То је хоризонтала ÷ успон × 100. Нагиб је успон ÷ хоризонтала × 100."
+            }
+          }
+        ],
+        "generic": {
+          "en": "Gradient % = rise ÷ run × 100.",
+          "sr": "Нагиб % = успон ÷ хоризонтала × 100."
+        }
+      }
+    },
+    {
+      "id": "summary",
+      "part": 4,
+      "type": "summary",
+      "title": {
+        "en": "What you learned",
+        "sr": "Шта сте научили"
+      },
+      "takeaways": [
+        {
+          "en": "A contour line joins points of equal elevation.",
+          "sr": "Изохипса спаја тачке исте надморске висине."
+        },
+        {
+          "en": "The interval is the elevation step between lines: read it in the margin, or count gaps between index contours.",
+          "sr": "Еквидистанца је висинска разлика између линија: прочитајте је на ободу или пребројте размаке између главних изохипси."
+        },
+        {
+          "en": "Close lines mean steep ground, wide lines gentle ground. A V pointing uphill is a valley; pointing downhill, a spur.",
+          "sr": "Збијене линије значе стрм терен, размакнуте благ. V окренуто узбрдо је долина; низбрдо, коса."
+        }
+      ],
+      "figure": {
+        "view": "map"
+      }
+    }
+  ]
+}

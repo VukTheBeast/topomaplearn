@@ -1,0 +1,146 @@
+{
+  "$schema": "./schema/glossary.schema.json",
+  "terms": {
+    "elevation": {
+      "term": {
+        "en": "elevation",
+        "sr": "надморска висина"
+      },
+      "def": {
+        "en": "Height above a reference level, here sea level.",
+        "sr": "Висина изнад референтног нивоа, овде нивоа мора."
+      },
+      "sources": [
+        "S51"
+      ],
+      "review": "unreviewed"
+    },
+    "contour-line": {
+      "term": {
+        "en": "contour line",
+        "sr": "изохипса"
+      },
+      "def": {
+        "en": "A line joining points of equal elevation.",
+        "sr": "Линија која спаја тачке исте надморске висине."
+      },
+      "sources": [
+        "S01",
+        "S51"
+      ],
+      "review": "unreviewed"
+    },
+    "contour-interval": {
+      "term": {
+        "en": "contour interval",
+        "sr": "еквидистанца"
+      },
+      "def": {
+        "en": "The difference in elevation between neighbouring contour lines. The mapmaker chooses it and states it in the map margin.",
+        "sr": "Разлика у висини између суседних изохипси. Бира је картограф и наводи је на ободу карте."
+      },
+      "sources": [
+        "S01",
+        "S50"
+      ],
+      "review": "unreviewed"
+    },
+    "index-contour": {
+      "term": {
+        "en": "index contour",
+        "sr": "главна изохипса"
+      },
+      "def": {
+        "en": "A thicker, labelled contour; on US Topo maps every fifth line. Other maps may differ: check the legend.",
+        "sr": "Дебља изохипса са ознаком висине; на картама [[US Topo]] свака пета. Друге карте могу да се разликују: проверите легенду."
+      },
+      "sources": [
+        "S02"
+      ],
+      "review": "unreviewed"
+    },
+    "intermediate-contour": {
+      "term": {
+        "en": "intermediate contour",
+        "sr": "основна изохипса"
+      },
+      "def": {
+        "en": "The thinner contour lines between index contours.",
+        "sr": "Тање изохипсе између главних изохипси."
+      },
+      "sources": [
+        "S02"
+      ],
+      "review": "unreviewed"
+    },
+    "cross-section": {
+      "term": {
+        "en": "cross-section",
+        "sr": "профил терена"
+      },
+      "def": {
+        "en": "The shape of the ground along a line, drawn as elevation against distance.",
+        "sr": "Облик терена дуж линије, приказан као висина у односу на растојање."
+      },
+      "sources": [],
+      "review": "unreviewed",
+      "sourceNeeded": "pilot-lesson-contour-lines.md §10 item 3"
+    },
+    "valley": {
+      "term": {
+        "en": "valley",
+        "sr": "долина"
+      },
+      "def": {
+        "en": "Low ground between higher ground. On a map, contours bend into a V pointing uphill.",
+        "sr": "Нижи терен између вишег терена. На карти изохипсе праве слово V окренуто узбрдо."
+      },
+      "sources": [
+        "S08"
+      ],
+      "review": "unreviewed"
+    },
+    "spur": {
+      "term": {
+        "en": "spur",
+        "sr": "коса"
+      },
+      "def": {
+        "en": "A ridge of high ground running down from a hill. On a map, contours bend into a V pointing downhill.",
+        "sr": "Гребен вишег терена који се спушта низ брдо. На карти изохипсе праве слово V окренуто низбрдо."
+      },
+      "sources": [
+        "S08"
+      ],
+      "review": "unreviewed"
+    },
+    "saddle": {
+      "term": {
+        "en": "saddle",
+        "sr": "седло"
+      },
+      "def": {
+        "en": "The low point on a ridge between two higher points.",
+        "sr": "Најнижа тачка гребена између две више тачке."
+      },
+      "sources": [
+        "S08"
+      ],
+      "review": "unreviewed"
+    },
+    "vertical-exaggeration": {
+      "term": {
+        "en": "vertical exaggeration",
+        "sr": "вертикално преувеличање"
+      },
+      "def": {
+        "en": "Stretching the vertical scale of a profile or 3D view relative to the horizontal. It must always be stated.",
+        "sr": "Развлачење вертикалне размере профила или 3Д приказа у односу на хоризонталну. Мора увек да буде наведено."
+      },
+      "sources": [
+        "S50"
+      ],
+      "review": "unreviewed"
+    }
+  }
+}

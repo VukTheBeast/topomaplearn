@@ -1,0 +1,126 @@
+/* Field Atlas design tokens (Phase 3 prototype).
+   Source of truth: docs/design-system.md. Hex values from design-direction.md §2 (D-P9, approved).
+   Tokens marked "P3" are Phase 3 additions, documented in design-system.md §2. */
+
+:root {
+  color-scheme: light;
+  /* Surfaces */
+  --paper: #F7F3EA;
+  --sheet: #FFFDF8;
+  --panel: #EEE7D7;
+  /* Text */
+  --ink: #1F2522;
+  --ink-2: #4F5751;
+  --ink-3: #6A706B;            /* P3: placeholder, disabled-but-readable text (4.6:1 on paper) */
+  /* Lines */
+  --rule: #CDC3AE;
+  --rule-strong: #8A806C;      /* P3: control borders and slider tracks, ≥ 3:1 on paper and sheet (WCAG 1.4.11) */
+  /* Map semantics */
+  --contour: #9C5A2B;
+  --contour-2: #9E6C3F;        /* P3-1, approved 2026-11-27: ≥ 3:1 on hillshaded paper with the settings below */
+  --hillshade-opacity: 0.2;     /* P3-1: multiply strength of relief shading on maps */
+  --hillshade-floor: 0.6;       /* P3-1: darkest shading value, so contours keep 3:1 on shaded slopes */
+  --water: #2B6A99;
+  --water-fill: #D3E4EE;
+  --water-fill-strong: #B9D3E3; /* P3: the flooded area while water is rising */
+  --forest: #5E7F4C;
+  --forest-fill: #E1E8D3;
+  /* Teaching and state */
+  --signal: #C8175D;
+  --signal-tint: #F6DCE6;      /* P3: background of a selected answer; never used alone */
+  --focus: #0B57D0;
+  --correct: #2E7451;
+  --correct-tint: #DDEBE2;
+  --incorrect: #A3470F;
+  --incorrect-tint: #F3E0D3;
+
+  /* Typography */
+  --font-serif: "Source Serif 4", "Noto Serif", Georgia, serif;
+  --font-sans: "Source Sans 3", "Noto Sans", system-ui, sans-serif;
+  --font-mono: "Source Code Pro", "Noto Sans Mono", ui-monospace, monospace;
+
+  /* Type scale: phone values; desktop overrides below (design-direction.md §3.3) */
+  --fs-display: 34px; --lh-display: 40px;
+  --fs-h1: 28px; --lh-h1: 34px;
+  --fs-h2: 22px; --lh-h2: 28px;
+  --fs-h3: 19px; --lh-h3: 26px;
+  --fs-body: 17px; --lh-body: 26px;
+  --fs-prose: 17px; --lh-prose: 27px;
+  --fs-small: 15px; --lh-small: 22px;
+  --fs-label: 13px; --lh-label: 18px; /* P3: eyebrow labels, chip text, map margin */
+  --fs-map: 12px;                     /* never below 12 px on figures */
+  --fs-data: 15px; --lh-data: 22px;
+
+  /* Spacing (4 px base) */
+  --s-1: 2px; --s-2: 4px; --s-3: 8px; --s-4: 12px; --s-5: 16px;
+  --s-6: 24px; --s-7: 32px; --s-8: 48px; --s-9: 64px; --s-10: 96px;
+
+  /* Layout */
+  --margin: 16px; --gutter: 16px; --content-max: 1360px;
+  --header-h: 48px; --bottom-nav-h: 64px;
+  --panel-w: 400px;
+
+  /* Shape */
+  --radius-control: 2px; --radius-pill: 999px; --hair: 1px;
+  --shadow-sheet: 0 -6px 24px rgba(31, 37, 34, 0.12);
+
+  /* Motion */
+  --dur-feedback: 140ms; --dur-panel: 240ms; --dur-explain: 900ms; --dur-highlight: 200ms;
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-explain: cubic-bezier(0.65, 0, 0.35, 1);
+
+  /* Touch targets */
+  --target-min: 24px; --target-primary: 44px;
+}
+
+@media (min-width: 600px) {
+  :root { --margin: 24px; --gutter: 20px; --header-h: 56px; }
+}
+@media (min-width: 1024px) {
+  :root {
+    --margin: 32px; --gutter: 24px;
+    --fs-display: 52px; --lh-display: 58px;
+    --fs-h1: 38px; --lh-h1: 44px;
+    --fs-h2: 28px; --lh-h2: 34px;
+    --fs-h3: 21px; --lh-h3: 28px;
+    --fs-body: 18px; --lh-body: 28px;
+    --fs-prose: 19px; --lh-prose: 30px;
+  }
+}
+
+/* Dark theme ("night paper"), design-direction.md §2.3. Surface values below paper are P3. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --paper: #151A18; --sheet: #1C2220; --panel: #232A27;
+    --ink: #ECE7DC; --ink-2: #B3ADA2; --ink-3: #9A958B;
+    --rule: #39413D; --rule-strong: #6B746F;
+    --contour: #D49A6A; --contour-2: #9E7553;
+    --water: #7FB4DA; --water-fill: #1F3341; --water-fill-strong: #27455A;
+    --forest: #9DBB86; --forest-fill: #243021;
+    --signal: #FF5C93; --signal-tint: #3D1A28;
+    --focus: #8AB4F8;
+    --correct: #7CC59E; --correct-tint: #1C3328;
+    --incorrect: #F0A070; --incorrect-tint: #3A2618;
+    --shadow-sheet: 0 -6px 24px rgba(0, 0, 0, 0.5);
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #151A18; --sheet: #1C2220; --panel: #232A27;
+  --ink: #ECE7DC; --ink-2: #B3ADA2; --ink-3: #9A958B;
+  --rule: #39413D; --rule-strong: #6B746F;
+  --contour: #D49A6A; --contour-2: #9E7553;
+  --water: #7FB4DA; --water-fill: #1F3341; --water-fill-strong: #27455A;
+  --forest: #9DBB86; --forest-fill: #243021;
+  --signal: #FF5C93; --signal-tint: #3D1A28;
+  --focus: #8AB4F8;
+  --correct: #7CC59E; --correct-tint: #1C3328;
+  --incorrect: #F0A070; --incorrect-tint: #3A2618;
+  --shadow-sheet: 0 -6px 24px rgba(0, 0, 0, 0.5);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-feedback: 0ms; --dur-panel: 0ms; --dur-explain: 0ms; --dur-highlight: 0ms; }
+}
