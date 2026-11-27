@@ -1,0 +1,17 @@
+---
+// Not found. One static file serves every language: it is prerendered in English and, in the
+// browser, redrawn in the URL's language. An unprefixed page path (/learn) redirects to the
+// reader's language.
+import Base from '../layouts/Base.astro';
+import view from '../views/not-found.ts';
+import { withLang } from '../i18n/index.ts';
+
+const { title, html } = withLang('en', () => ({ title: view.title(), html: view.render() }));
+---
+<Base lang="en" path={null} title={title} html={html}>
+  <script>
+    import { boot } from '../islands/boot.ts';
+    import { hydrateNotFound } from '../islands/not-found.ts';
+    hydrateNotFound(boot);
+  </script>
+</Base>

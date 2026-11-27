@@ -4,23 +4,31 @@
   "version": "0.1.0",
   "description": "Topo: a visual-first platform for learning to read topographic maps.",
   "type": "module",
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": ">=22.23.4"
+  },
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview --port 4173 --strictPort",
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview --port 4173",
+    "check": "astro check",
     "test": "vitest run",
-    "test:unit": "vitest run",
-    "test:content": "node scripts/validate-content.mjs",
+    "test:content": "node scripts/validate-content.ts",
     "test:e2e": "node tests/e2e/run.cjs",
-    "i18n:latin": "node scripts/export-latin.mjs"
+    "test:weight": "node tests/e2e/weight.cjs",
+    "content:schema": "node scripts/build-schemas.ts",
+    "i18n:latin": "node scripts/export-latin.ts"
   },
   "dependencies": {
-    "three": "0.170.0"
+    "astro": "7.4.12",
+    "three": "0.170.0",
+    "zod": "4.6.7"
   },
   "devDependencies": {
-    "ajv": "8.17.1",
-    "vite": "6.4.6",
-    "vitest": "3.2.7"
+    "@astrojs/check": "0.9.12",
+    "@types/node": "22.20.7",
+    "@types/three": "0.170.0",
+    "typescript": "5.9.3",
+    "vitest": "5.1.0"
   }
 }

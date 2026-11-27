@@ -1,0 +1,24 @@
+---
+// "/": send the reader to their language (remembered choice, then the browser's languages).
+// Without JavaScript the meta refresh goes to English, and the links offer every language.
+import { LANGUAGES } from '../config.ts';
+import { href } from '../paths.ts';
+---
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Topo</title>
+<script>
+  import { preferredLang } from '../i18n/index.ts';
+  import { href } from '../paths.ts';
+  location.replace(href('', preferredLang()) + location.search + location.hash);
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=/en/"></noscript>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+</head>
+<body style="font:18px/1.5 Georgia,serif;max-width:40em;margin:48px auto;padding:0 16px">
+<p>{LANGUAGES.map((l, i) => <>{i ? ' · ' : ''}<a href={href('', l.code)} lang={l.html}>{l.label}</a></>)}</p>
+</body>
+</html>

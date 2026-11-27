@@ -1,0 +1,92 @@
+{
+  "$id": "https://topo.example/schema/glossary.schema.json",
+  "title": "Topo glossary",
+  "$comment": "Generated from src/content/*.ts by npm run content:schema. Do not edit.",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "terms": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^[a-z0-9-]+$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "term": {
+            "type": "object",
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sr": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Serbian, Cyrillic (canonical)"
+              }
+            },
+            "required": [
+              "en",
+              "sr"
+            ],
+            "additionalProperties": false
+          },
+          "def": {
+            "type": "object",
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sr": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Serbian, Cyrillic (canonical)"
+              }
+            },
+            "required": [
+              "en",
+              "sr"
+            ],
+            "additionalProperties": false
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^S\\d\\d$"
+            }
+          },
+          "review": {
+            "type": "string",
+            "enum": [
+              "unreviewed",
+              "reviewed"
+            ],
+            "description": "Expert and Serbian editorial review (D10)"
+          },
+          "sourceNeeded": {
+            "description": "Why the definition has no source yet",
+            "type": "string"
+          }
+        },
+        "required": [
+          "term",
+          "def",
+          "sources",
+          "review"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "terms"
+  ],
+  "additionalProperties": false
+}

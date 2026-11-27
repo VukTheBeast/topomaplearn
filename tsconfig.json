@@ -1,0 +1,11 @@
+{
+  "extends": "astro/tsconfigs/strict",
+  "include": [".astro/types.d.ts", "src", "content", "scripts", "tests/unit", "astro.config.mjs", "vitest.config.ts"],
+  "exclude": ["dist", "node_modules"],
+  "compilerOptions": {
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "resolveJsonModule": true,
+    "types": ["astro/client", "node"]
+  }
+}

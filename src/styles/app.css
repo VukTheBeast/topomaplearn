@@ -1,6 +1,6 @@
 /* Production additions (milestone 1). Uses only approved tokens (P3-3). */
 
-/* Lesson chrome: the router renders into #app; let the existing lesson layout see header + main as body children. */
+/* Lesson chrome: the page renders into #app; let the lesson layout see header + main as body children. */
 .lesson-page #app { display: contents; }
 .lesson-twin { flex: 1; min-height: 0; }
 .lesson-header .lang-select select { height: 32px; }
@@ -74,8 +74,16 @@
    .lesson-row.pilot { background: linear-gradient(to right, var(--panel), transparent 70%); }
    .block-type.task { color: var(--ink); }
    .card.is-active { border-left-color: var(--ink); }
-   plus NAV_CURRENT = 'ink' in src/pages/learn.js. */
+   plus NAV_CURRENT = '--ink' in src/views/learn.ts. */
 .profile-options { grid-template-columns: minmax(0, 1fr); }
 .profile-options .option { display: grid; grid-template-columns: 28px minmax(0, 1fr); align-items: center; padding: 6px 8px; }
 .po-chart { display: block; min-width: 0; }
 .po-chart svg { display: block; }
+
+/* Learn: the prerequisite map sits beside the curriculum on desktop only. */
+.curriculum .cur-list { grid-column: 1 / -1; }
+.cmap-aside { display: none; }
+@media (min-width: 1024px) {
+  .curriculum .cur-list { grid-column: 1 / span 8; }
+  .cmap-aside { display: block; grid-column: 10 / span 3; }
+}

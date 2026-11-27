@@ -1,0 +1,21 @@
+---
+import { getEntry } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import view from '../../../views/learn.ts';
+import { withLang } from '../../../i18n/index.ts';
+import { langPaths } from '../../../i18n/pages.ts';
+
+export const getStaticPaths = langPaths;
+const { code } = Astro.props;
+const lesson = (await getEntry('lessons', 'contour-lines'))!.data;
+const { title, html } = withLang(code, () => ({ title: view.title(lesson), html: view.render(lesson) }));
+---
+<Base lang={code} path="learn" title={title} html={html} active={view.section(lesson)}>
+  <script type="application/json" id="learn-data" set:html={JSON.stringify({ lessonId: lesson.id })} />
+  <script>
+    import { boot, pageData } from '../../../islands/boot.ts';
+    import { hydrateLearn } from '../../../islands/learn.ts';
+    boot();
+    hydrateLearn(document.getElementById('main')!, pageData<{ lessonId: string }>('learn-data').lessonId);
+  </script>
+</Base>

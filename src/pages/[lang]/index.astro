@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import view from '../../views/home.ts';
+import { withLang } from '../../i18n/index.ts';
+import { langPaths } from '../../i18n/pages.ts';
+
+export const getStaticPaths = langPaths;
+const { code } = Astro.props;
+const { title, html } = withLang(code, () => ({ title: view.title(), html: view.render() }));
+---
+<Base lang={code} path="" title={title} html={html} active={view.section()}>
+  <script>
+    import { boot } from '../../islands/boot.ts';
+    import { hydrateHome } from '../../islands/home.ts';
+    boot();
+    hydrateHome(document.getElementById('main')!);
+  </script>
+</Base>

@@ -1,0 +1,22 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import view from '../../views/me.ts';
+import { withLang } from '../../i18n/index.ts';
+import { langPaths } from '../../i18n/pages.ts';
+
+export const getStaticPaths = langPaths;
+const { code } = Astro.props;
+const titles = Object.fromEntries((await getCollection('lessons')).map((e) => [e.data.id, e.data.title]));
+const { title, html } = withLang(code, () => ({ title: view.title(), html: view.render() }));
+---
+<Base lang={code} path="me" title={title} html={html} active={view.section()}>
+  <script type="application/json" id="me-data" set:html={JSON.stringify(titles)} />
+  <script>
+    import { boot, pageData } from '../../islands/boot.ts';
+    import { hydrateMe } from '../../islands/me.ts';
+    import type { LText } from '../../i18n/index.ts';
+    boot();
+    hydrateMe(document.getElementById('main')!, pageData<Record<string, LText>>('me-data'));
+  </script>
+</Base>

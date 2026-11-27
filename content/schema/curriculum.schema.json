@@ -1,0 +1,333 @@
+{
+  "$id": "https://topo.example/schema/curriculum.schema.json",
+  "title": "Topo curriculum",
+  "$comment": "Generated from src/content/*.ts by npm run content:schema. Do not edit.",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "levels": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "n": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "title": {
+            "type": "object",
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sr": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Serbian, Cyrillic (canonical)"
+              }
+            },
+            "required": [
+              "en",
+              "sr"
+            ],
+            "additionalProperties": false
+          },
+          "tag": {
+            "type": "object",
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sr": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Serbian, Cyrillic (canonical)"
+              }
+            },
+            "required": [
+              "en",
+              "sr"
+            ],
+            "additionalProperties": false
+          },
+          "later": {
+            "type": "object",
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sr": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Serbian, Cyrillic (canonical)"
+              }
+            },
+            "required": [
+              "en",
+              "sr"
+            ],
+            "additionalProperties": false
+          },
+          "capstone": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "object",
+                "properties": {
+                  "en": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "sr": {
+                    "type": "string",
+                    "minLength": 1,
+                    "description": "Serbian, Cyrillic (canonical)"
+                  }
+                },
+                "required": [
+                  "en",
+                  "sr"
+                ],
+                "additionalProperties": false
+              },
+              "min": {
+                "type": "integer",
+                "minimum": -9007199254740991,
+                "maximum": 9007199254740991
+              }
+            },
+            "required": [
+              "title",
+              "min"
+            ],
+            "additionalProperties": false
+          },
+          "modules": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "n": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "object",
+                  "properties": {
+                    "en": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "sr": {
+                      "type": "string",
+                      "minLength": 1,
+                      "description": "Serbian, Cyrillic (canonical)"
+                    }
+                  },
+                  "required": [
+                    "en",
+                    "sr"
+                  ],
+                  "additionalProperties": false
+                },
+                "lessons": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "n": {
+                        "type": "string"
+                      },
+                      "title": {
+                        "type": "object",
+                        "properties": {
+                          "en": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "sr": {
+                            "type": "string",
+                            "minLength": 1,
+                            "description": "Serbian, Cyrillic (canonical)"
+                          }
+                        },
+                        "required": [
+                          "en",
+                          "sr"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "min": {
+                        "description": "Minutes; null until the lesson is designed",
+                        "anyOf": [
+                          {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 9007199254740991
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "pilot": {
+                        "type": "boolean"
+                      },
+                      "lenses": {
+                        "type": "array",
+                        "items": {
+                          "type": "string",
+                          "enum": [
+                            "why",
+                            "field"
+                          ]
+                        }
+                      },
+                      "taster": {
+                        "type": "boolean"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "n",
+                      "title"
+                    ],
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "required": [
+                "id",
+                "n",
+                "title",
+                "lessons"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "id",
+          "n",
+          "title",
+          "tag",
+          "modules"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "paths": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "object",
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sr": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Serbian, Cyrillic (canonical)"
+              }
+            },
+            "required": [
+              "en",
+              "sr"
+            ],
+            "additionalProperties": false
+          },
+          "for": {
+            "type": "object",
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sr": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Serbian, Cyrillic (canonical)"
+              }
+            },
+            "required": [
+              "en",
+              "sr"
+            ],
+            "additionalProperties": false
+          },
+          "lens": {
+            "type": "string",
+            "enum": [
+              "why",
+              "field"
+            ]
+          },
+          "time": {
+            "type": "object",
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sr": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Serbian, Cyrillic (canonical)"
+              }
+            },
+            "required": [
+              "en",
+              "sr"
+            ],
+            "additionalProperties": false
+          },
+          "fig": {
+            "type": "string",
+            "enum": [
+              "route",
+              "contours",
+              "bearing",
+              "dem"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "for",
+          "lens",
+          "time",
+          "fig"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "levels",
+    "paths"
+  ],
+  "additionalProperties": false
+}

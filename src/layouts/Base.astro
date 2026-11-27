@@ -1,0 +1,52 @@
+---
+// Every page: <head>, the app shell (or the bare lesson frame) and the page's prerendered view.
+// Dark theme is off until relief shading works on dark paper (P3-8, open): data-theme="light".
+import '../styles/tokens.css';
+import '../styles/base.css';
+import '../styles/components.css';
+import '../styles/pages.css';
+import '../styles/app.css';
+import { langInfo, withLang, t, type LangCode } from '../i18n/index.ts';
+import { LANGUAGES } from '../config.ts';
+import { href } from '../paths.ts';
+import { shellParts, type SectionId } from '../ui/shell.ts';
+
+interface Props {
+  lang: LangCode;
+  /** Page path below the language prefix, e.g. "learn". null for pages without language versions. */
+  path: string | null;
+  title: string;
+  html: string;
+  chrome?: 'app' | 'lesson';
+  active?: SectionId | null;
+}
+const { lang, path, title, html, chrome = 'app', active = null } = Astro.props;
+const info = langInfo(lang);
+const shell = chrome === 'app' ? withLang(lang, () => shellParts(active)) : null;
+const description = withLang(lang, () => t('metaDescription'));
+---
+<!doctype html>
+<html lang={info.html} data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{title}</title>
+<meta name="description" content={description}>
+<meta name="theme-color" content="#F7F3EA">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+{path !== null && LANGUAGES.map((l) => <link rel="alternate" hreflang={l.html} href={href(path, l.code)}>)}
+<slot name="head" />
+</head>
+<body class={chrome === 'lesson' ? 'lesson-page' : 'has-bottom-nav'} data-path={path ?? ''}>
+{shell ? (
+  <>
+    <Fragment set:html={shell.before} />
+    <main id="main" tabindex="-1"><Fragment set:html={html} /></main>
+    <Fragment set:html={shell.after} />
+  </>
+) : (
+  <div id="app" class="lesson-app"><Fragment set:html={html} /></div>
+)}
+<slot />
+</body>
+</html>

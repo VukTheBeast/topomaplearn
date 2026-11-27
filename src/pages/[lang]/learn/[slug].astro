@@ -1,0 +1,29 @@
+---
+// One page per built lesson and language. The lesson comes from the content collection,
+// validated against the Zod schema at build time (D11), and is embedded for the player.
+import { getCollection } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import view from '../../../views/lesson.ts';
+import { withLang, type LangCode } from '../../../i18n/index.ts';
+import { langPaths, jsonForScript } from '../../../i18n/pages.ts';
+import type { LessonT } from '../../../content/lesson-schema.ts';
+import SOURCES from '../../../../content/sources.json';
+
+export async function getStaticPaths() {
+  const lessons = await getCollection('lessons');
+  return langPaths().flatMap((l) => lessons.map((e) => ({ params: { ...l.params, slug: e.data.slug }, props: { code: l.props.code, lesson: e.data } })));
+}
+const { code, lesson } = Astro.props as { code: LangCode; lesson: LessonT };
+const { title, html } = withLang(code, () => ({ title: view.title(lesson), html: view.render(lesson) }));
+---
+<Base lang={code} path={`learn/${lesson.slug}`} title={title} html={html} chrome="lesson" active={view.section(lesson)}>
+  <script type="application/json" id="lesson-data" set:html={jsonForScript({ lesson, sources: SOURCES })} />
+  <script>
+    import { boot, pageData } from '../../../islands/boot.ts';
+    import { mountLesson } from '../../../islands/lesson.ts';
+    import type { LessonT } from '../../../content/lesson-schema.ts';
+    boot();
+    const { lesson, sources } = pageData<{ lesson: LessonT; sources: Parameters<typeof mountLesson>[2] }>('lesson-data');
+    mountLesson(document.getElementById('app')!, lesson, sources);
+  </script>
+</Base>

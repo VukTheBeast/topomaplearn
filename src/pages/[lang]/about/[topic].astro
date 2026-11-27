@@ -1,0 +1,18 @@
+---
+import Base from '../../../layouts/Base.astro';
+import view, { INFO_TOPICS, type InfoTopic } from '../../../views/info.ts';
+import { withLang, type LangCode } from '../../../i18n/index.ts';
+import { langPaths } from '../../../i18n/pages.ts';
+
+export function getStaticPaths() {
+  return langPaths().flatMap((l) => INFO_TOPICS.map((topic) => ({ params: { ...l.params, topic }, props: { ...l.props, topic } })));
+}
+const { code, topic } = Astro.props as { code: LangCode; topic: InfoTopic };
+const { title, html } = withLang(code, () => ({ title: view.title(topic), html: view.render(topic) }));
+---
+<Base lang={code} path={`about/${topic}`} title={title} html={html} active={view.section(topic)}>
+  <script>
+    import { boot } from '../../../islands/boot.ts';
+    boot();
+  </script>
+</Base>

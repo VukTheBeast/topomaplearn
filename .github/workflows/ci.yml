@@ -11,8 +11,10 @@ jobs:
         with:
           node-version: 22
           cache: npm
-      - run: npm ci
-      - run: npm test            # unit tests, tokens and contrast, transliteration, progress, content schema
-      - run: npm run build
+      - run: npm ci                  # .npmrc sets legacy-peer-deps (works around an npm 10 peer-resolution crash)
+      - run: npm run check           # TypeScript (strict) over .astro, src, scripts and tests
+      - run: npm test                # unit tests: terrain, transliteration, tokens and contrast, progress, content schema
+      - run: npm run test:content    # every content file against its Zod schema, plus consistency checks
+      - run: npm run build           # 32 prerendered pages; also validates lessons through the content collection
 # The end-to-end suite (tests/e2e/run.cjs) runs where Playwright and Chromium are installed; adding it here
 # needs Playwright as a dev dependency and `npx playwright install --with-deps chromium`.

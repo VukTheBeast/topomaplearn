@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import view, { SECTION_PAGES, type SectionPage } from '../../views/section.ts';
+import { withLang, type LangCode } from '../../i18n/index.ts';
+import { langPaths } from '../../i18n/pages.ts';
+
+export function getStaticPaths() {
+  return langPaths().flatMap((l) => SECTION_PAGES.map((section) => ({ params: { ...l.params, section }, props: { ...l.props, section } })));
+}
+const { code, section } = Astro.props as { code: LangCode; section: SectionPage };
+const { title, html } = withLang(code, () => ({ title: view.title(section), html: view.render(section) }));
+---
+<Base lang={code} path={section} title={title} html={html} active={view.section(section)}>
+  <script>
+    import { boot } from '../../islands/boot.ts';
+    boot();
+  </script>
+</Base>
