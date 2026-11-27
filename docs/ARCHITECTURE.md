@@ -62,4 +62,13 @@ The end-to-end suite checks all three by watching network requests.
 
 ## Performance (measured 2026-11-27, Chromium, production build)
 
-See the report in the project thread for the figures. Not yet measured: frame rate and memory on real phones (the condition on P3-4).
+Total transfer on first visit, empty cache, local server, no throttling:
+
+| Page | Phone 390 px | Desktop 1440 px |
+|---|---|---|
+| Home | 269 KB (no 3D) | 396 KB (with 3D) |
+| Lesson 2.1 | 287 KB (no 3D) | 415 KB (with 3D) |
+
+The Phase 3 prototype's phone homepage was 389 KB. three.js is 124 KB gzipped after tree-shaking (171 KB vendored in the prototype). Fonts are the largest part of every page.
+
+Not yet measured: frame rate and memory on real phones (the condition on P3-4), and load times on a throttled connection. A performance budget has not been set (production-readiness-checklist §5).
